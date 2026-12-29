@@ -1,15 +1,35 @@
 # Build With Kieran
 
-**Exploring AI, building tools, and sharing what I learn along the way.**
+### Deploying 10x technologies into 1x social systems.
 
-Hi, I’m Kieran Blanks 👋 I’m a founder and workforce strategist who builds AI tools for public agencies, educators and workforce teams. I’m especially interested in how we can help people find training, navigate career changes and access public services.
+I’m Kieran Blanks, a founder, builder, and systems thinker fascinated by the relationship between technological progress and human progress.
+
+We’re developing increasingly powerful technologies while many of the social systems we depend on are struggling to keep pace. That gap is where I spend my time.
+
+I’m exploring how artificial intelligence, robotics, and emerging technologies can multiply human capability, boost business productivity, expand economic opportunity, and improve our quality of life.
+
+I keep coming back to one question.
+
+**As machines become more capable, how do we become better at being human?**
 
 ## What I’m exploring
 
-- **Applied AI** — Agents and workflows that help teams research, plan and make decisions.
-- **Workforce intelligence** — Tools that connect people’s skills to emerging career paths.
-- **Public-sector technology** — Ways to simplify everyday tasks for staff and the people they serve.
-- **AI literacy** — Practical exercises that help teams decide when to use AI and where human judgment matters.
+| Area | Questions driving my curiosity |
+| --- | --- |
+| 🧠 Applied AI | How can intelligence become more accessible and useful? |
+| 🤖 Robotics & Embodied AI | How can intelligent machines improve our physical world? |
+| ⚡ Human Augmentation | How can technology multiply our individual and collective capabilities? |
+| 🏢 Enterprise AI | How can organizations fundamentally rethink productivity? |
+| 🌍 Social Systems | How can institutions evolve alongside technological progress? |
+| 🤝 Human-Machine Coexistence | How do we design a future where humans and intelligent machines thrive together? |
+
+## Currently going deeper into
+
+- Robotics and embodied intelligence
+- Agentic AI and autonomous workflows
+- Human-machine collaboration
+- AI-enabled organizational transformation
+- The societal implications of emerging technologies
 
 ## My background
 
@@ -35,4 +55,4 @@ If the draft saves ten minutes but leaves more people confused about their next 
 
 ## Build with me
 
-I’d love to hear from developers, researchers, entrepreneurs and public-sector teams working on AI for economic and social impact. [Connect with me on LinkedIn](https://www.linkedin.com/in/kieranblanks/) and tell me what you’re testing and how you’ll measure success.
+I’d love to hear from developers, researchers, entrepreneurs and public-sector teams exploring how AI and robotics can improve the way we work and live. [Connect with me on LinkedIn](https://www.linkedin.com/in/kieranblanks/) and tell me what you’re testing and how you’ll measure success.
