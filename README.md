@@ -1,8 +1,8 @@
-# Hi, I’m Kieran Blanks 👋
+# Build With Kieran
 
-**AI Builder · Founder · Workforce Innovation Strategist**
+**Exploring AI, building tools, and sharing what I learn along the way.**
 
-I work at the intersection of artificial intelligence, workforce development and institutional innovation. I’m interested in how governments, businesses and educational institutions can use AI to expand economic opportunity and improve public services.
+Hi, I’m Kieran Blanks 👋 I’m a founder and workforce strategist who builds AI tools for public agencies, educators and workforce teams. I’m especially interested in how we can help people find training, navigate career changes and access public services.
 
 ## What I’m exploring
 
@@ -33,6 +33,6 @@ Here’s a sample pilot for a career center.
 
 If the draft saves ten minutes but leaves more people confused about their next step, I’d revise it before expanding the pilot.
 
-## Let’s collaborate
+## Build with me
 
 I’d love to hear from developers, researchers, entrepreneurs and public-sector teams working on AI for economic and social impact. [Connect with me on LinkedIn](https://www.linkedin.com/in/kieranblanks/) and tell me what you’re testing and how you’ll measure success.
