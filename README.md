@@ -30,7 +30,7 @@ If the draft saves ten minutes but leaves more people confused, I’d revise it 
 
 - Founder & CEO, [The Blankslate Group](https://theblankslategroup.com)
 - Head of Product & New Ventures, [Opportunity Hub](https://opportunityhub.co/)
-- Aspen Institute Fellow
+- Aspen Institute Fellow — [What Bloomberg CityLab Taught Me About Leading Before You Have the Answers](https://www.aspeninstitute.org/blog-posts/what-bloomberg-citylab-taught-me-about-leading-before-you-have-the-answers/)
 - I led the Missouri Tech First initiative, backed by $7 million in state funding.
 
 ### Build with me
