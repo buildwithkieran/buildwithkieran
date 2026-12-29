@@ -1,10 +1,10 @@
 # Build With Kieran
 
-### Deploying 10x technologies into 1x social systems.
+### Helping 1x social systems evolve alongside 10x technologies.
 
 I’m Kieran Blanks, a founder, builder, and systems thinker fascinated by the relationship between technological progress and human progress.
 
-We’re developing increasingly powerful technologies while many of the social systems we depend on are struggling to keep pace. That gap is where I spend my time.
+When a tool makes a task ten times faster, who benefits from the time it saves? I’m interested in how we can redesign the way we work so a faster process gives a career coach more time with a job seeker, or a robot takes on a physically demanding task while workers decide how it fits into their day.
 
 I’m exploring how artificial intelligence, robotics, and emerging technologies can multiply human capability, boost business productivity, expand economic opportunity, and improve our quality of life.
 
