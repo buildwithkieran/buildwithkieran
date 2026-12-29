@@ -36,7 +36,7 @@ I keep coming back to one question.
 - Founder & CEO, [The Blankslate Group](https://theblankslategroup.com)
 - Head of Product & New Ventures, [Opportunity Hub](https://opportunityhub.co/)
 - Aspen Institute Fellow
-- Former VP of Workforce Systems, Cortex Innovation District, where I led [Tech First](https://www.cortexstl.org/newsroom/articles/cortex-secures-7m-from-state-of-missouri-to-accelerate-tech-workforce-training), a Missouri workforce initiative backed by $7 million in state funding
+- I led the Missouri Tech First initiative, backed by $7 million in state funding.
 
 ## How I approach a prototype
 
